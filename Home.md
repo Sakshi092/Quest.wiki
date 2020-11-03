@@ -1,0 +1,1 @@
+# What is Deadlock?[Answer](https://www.javatpoint.com/deadlock-in-java)
