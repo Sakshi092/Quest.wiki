@@ -8,4 +8,4 @@
 a. Predicate
 b. Function
 c. Consumer
-8.Double colon
+8. Double colon
