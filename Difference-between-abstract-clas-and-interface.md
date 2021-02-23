@@ -1,4 +1,4 @@
-[Answer](https://www.javatpoint.com/difference-between-abstract-class-and-interface)
+[Answer](https://www.javatpoint.com/difference-between-abstract-class-and-interface)[Answer](https://beginnersbook.com/2013/05/java-abstract-class-method/)
 
 Abstract Class :
  1.can have abstract and non abstract method.
