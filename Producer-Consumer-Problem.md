@@ -1,0 +1,1 @@
+[Answer](https://crunchify.com/java-producer-consumer-example-handle-concurrent-read-write/)
