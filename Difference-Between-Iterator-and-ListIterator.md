@@ -1,0 +1,1 @@
+[Answer](https://www.geeksforgeeks.org/difference-between-an-iterator-and-listiterator-in-java/)
