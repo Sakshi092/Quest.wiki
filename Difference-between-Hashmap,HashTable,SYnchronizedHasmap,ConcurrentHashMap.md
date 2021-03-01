@@ -15,8 +15,9 @@ Difference between HashTable and concurrentHashMap
 7) ConcurrentHashMap is more efficient for threaded applications.
 
 Synchronized HashMap Vs HashTable Vs ConcurrentHashMap In Java :
-Synchronized HashMap	HashTable	ConcurrentHashMap
-Locking Level	Object Level	Object Level	Segment Level
+
+                        Synchronized HashMap    	                               HashTable	                               ConcurrentHashMap
+Locking Level	      -  Object Level	                                             - Object Level	                              - Segment Level
 Synchronized operations	All operations are synchronized.	All operations are synchronized.	Only update operations are synchronized.
 How many threads can enter into a map at a time?	Only one thread	Only one thread	By default, 16 threads can perform update operations and any number of threads can perform read operations at a time.
 Null Keys And Null Values	Allows one null key and any number of null values.	Doesn’t allow null keys and null values.	Doesn’t allow null keys and null values.
